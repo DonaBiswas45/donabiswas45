@@ -1,75 +1,82 @@
 ## Hi there 👋
 
+
 <div align="center">
 
-```
-██████╗  ██████╗ ███╗   ██╗ █████╗ 
-██╔══██╗██╔═══██╗████╗  ██║██╔══██╗
-██║  ██║██║   ██║██╔██╗ ██║███████║
-██║  ██║██║   ██║██║╚██╗██║██╔══██║
-██████╔╝╚██████╔╝██║ ╚████║██║  ██║
-╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═╝
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Dona%20Biswas&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Graduate%20%7C%20Builder%20%7C%20Explorer&descAlignY=58&descSize=18" width="100%"/>
 
-### `< building things that matter />`
+<br/>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=F97316&center=true&vCenter=true&width=500&lines=ML+%7C+Web+Dev+%7C+Game+Dev+explorer;Python+%2B+React+%2B+Java+%2B+more;Turning+ideas+into+code+since+forever;Graduate+%7C+Builder+%7C+Curious+mind)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Hello+World!+I'm+Dona+%F0%9F%91%8B;ML+%2B+Web+Dev+%2B+Game+Dev+%F0%9F%9A%80;Graduate+from+IGDTUW+%F0%9F%8E%93;Turning+curiosity+into+code+%E2%9C%A8;Building+things+that+matter+%F0%9F%92%AB)](https://git.io/typing-svg)
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=DonaBiswas45&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="profile views"/>
 
 </div>
 
 ---
 
-## 🧠 `whoami`
+<img align="right" alt="Coding" width="360" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
+
+## 🌙 About Me
 
 ```python
-dona = {
-    "status"    : "Graduate & builder 🎓",
-    "based_in"  : "India 🇮🇳",
-    "interests" : ["Machine Learning", "Web Dev", "Game Dev", "Everything in between"],
-    "currently" : "Exploring, building, breaking, and learning",
-    "fun_fact"  : "I debug with coffee and curiosity ☕"
-}
+class DonaBiswas:
+
+    name     = "Dona Biswas"
+    college  = "IGDTUW 🎓"
+    status   = "Graduate | Open to work ✨"
+    location = "India 🇮🇳"
+
+    loves = [
+        "Machine Learning 🧠",
+        "Web Development 🌐",
+        "Game Development 🎮",
+        "Problem Solving 🔍",
+        "Hackathons ⚡"
+    ]
+
+    currently_doing = "Building cool things & exploring new tech"
+    
+    fun_fact = "I debug with ☕ and sheer determination"
+
+    def say_hi(self):
+        print("Thanks for visiting! Let's build something amazing 🚀")
 ```
+
+<br clear="right"/>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ My Arsenal
 
 <div align="center">
 
-**Languages**
+### 💻 Languages
+<img src="https://skillicons.dev/icons?i=python,javascript,java,cpp,html,css,sql&theme=dark&perline=7" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**AI / ML**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+### ⚡ Frameworks & Tools
+<img src="https://skillicons.dev/icons?i=react,tensorflow,git,github,vscode,figma&theme=dark&perline=6" />
 
 </div>
 
 ---
 
-## 🚀 Projects Spotlight
+## 🚀 Featured Projects
 
-| 🔬 Project | 💡 What it does | 🛠 Stack |
-|---|---|---|
-| 🧠 **Brain Tumor Detector** | Deep learning model to detect brain tumors from MRI scans | Python, Deep Learning |
-| 🔐 **User Auth System** | Secure authentication system with login/register flow | Java |
-| 🎭 **Personality Predictor** | Predicts personality traits using ML algorithms | Python, ML |
-| 🎮 **game.io** | Browser-based interactive game | JavaScript |
-| ⚡ **React Card UI** | Clean, interactive card components | React, JS |
+<div align="center">
+
+| 🔬 | Project | Description | Tech |
+|:---:|:---|:---|:---:|
+| 🧠 | **[Brain Tumor Detector](https://github.com/DonaBiswas45/Brain-tumor-deep-learning)** | Deep learning model that detects brain tumors from MRI scans | `Python` `DL` |
+| 🎭 | **[Personality Predictor](https://github.com/DonaBiswas45/Personality-Prediction-)** | ML model to predict personality types from behavioral data | `Python` `ML` |
+| 🔐 | **[User Auth System](https://github.com/DonaBiswas45/User-Authentication-System)** | Secure authentication system with full login/register flow | `Java` |
+| 🎮 | **[game.io](https://github.com/DonaBiswas45/game.io.github)** | Browser-based interactive game | `JavaScript` |
+| ⚡ | **[ibc_alt_hack](https://github.com/DonaBiswas45/ibc_alt_hack_dona)** | Hackathon project built in Rust | `Rust` |
+| 🃏 | **[React Card UI](https://github.com/DonaBiswas45/react-card-practise)** | Clean, interactive card components in React | `React` |
+
+</div>
 
 ---
 
@@ -77,36 +84,49 @@ dona = {
 
 <div align="center">
 
-![Dona's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DonaBiswas45&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=F97316&icon_color=F97316)
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DonaBiswas45&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DonaBiswas45&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=F97316)
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DonaBiswas45&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9"/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=DonaBiswas45&theme=radical&hide_border=true&background=0d1117&ring=F97316&fire=F97316&currStreakLabel=F97316)
+</div>
 
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=DonaBiswas45&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub Streak"/>
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=DonaBiswas45&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6"/>
 </div>
 
 ---
 
 ## 🌱 Currently Exploring
 
-```bash
-$ dona --learning
+<div align="center">
 
-> Advanced ML architectures
-> Full-stack web applications  
-> Game development fundamentals
-> Open source contributions
 ```
+🔭  Advanced Deep Learning architectures
+🌐  Full-stack web applications  
+🎮  Game development with JavaScript
+🤝  Open source contributions
+💼  Exciting opportunities!
+```
+
+</div>
 
 ---
 
-## 📫 Let's Connect
+## 🤝 Let's Connect!
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-DonaBiswas45-181717?style=for-the-badge&logo=github)](https://github.com/DonaBiswas45)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail)](mailto:your@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DonaBiswas45)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
 
 </div>
 
@@ -114,8 +134,8 @@ $ dona --learning
 
 <div align="center">
 
-*"Code is like humor. When you have to explain it, it's bad."* 🖤
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&animation=twinkling" width="100%"/>
 
-![Visitor Count](https://komarev.com/ghpvc/?username=DonaBiswas45&color=F97316&style=flat-square&label=Profile+Views)
+*✨ "The best way to predict the future is to create it."*
 
 </div>
