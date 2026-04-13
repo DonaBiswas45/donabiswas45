@@ -47,21 +47,7 @@ class DonaBiswas:
 
 <br clear="right"/>
 
----
 
-## 🛠️ My Arsenal
-
-<div align="center">
-
-### 💻 Languages
-<img src="https://skillicons.dev/icons?i=python,javascript,java,cpp,html,css,sql&theme=dark&perline=7" />
-
-### ⚡ Frameworks & Tools
-<img src="https://skillicons.dev/icons?i=react,tensorflow,git,github,vscode,figma&theme=dark&perline=6" />
-
-</div>
-
----
 
 ## 🚀 Featured Projects
 
@@ -94,15 +80,7 @@ class DonaBiswas:
   <img src="https://streak-stats.demolab.com?user=DonaBiswas45&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub Streak"/>
 </div>
 
----
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=DonaBiswas45&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6"/>
-</div>
-
----
 
 ## 🌱 Currently Exploring
 
